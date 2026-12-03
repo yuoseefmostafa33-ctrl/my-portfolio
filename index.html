@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Youseef Mustafa — Frontend Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Youseef Mustafa, a frontend developer from Cairo building honest, detailed websites."
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:ital,wght@0,400;0,500;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="option.css" />
+  </head>
+  <body>
+    <!-- ===================== NAVBAR ===================== -->
+    <nav class="navbar">
+      <a href="#home" class="logo">YM.</a>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- ===================== HERO ===================== -->
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <div class="hero-text reveal">
+          <p class="label">Frontend Developer &middot; Cairo</p>
+          <h1 class="hero-name">
+            Youseef<br />Mustafa<span class="gold-dot">.</span>
+          </h1>
+          <p class="hero-sub" dir="rtl">
+            أبني مواقع بتعكس شخصية صاحبها.<br />كل موقع قصة، وكل تفصيلة ليها
+            معنى.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-gold">View Work</a>
+            <a href="#contact" class="btn btn-outline">Let's Talk</a>
+          </div>
+        </div>
+
+        <div class="hero-photo reveal">
+          <div class="photo-frame">
+            <!-- ضع صورتك هنا: youseef.jpg -->
+            <img
+              src="youseef.jpg"
+              alt="Youseef Mustafa"
+              loading="lazy"
+              onerror="
+                this.style.display = 'none';
+                this.nextElementSibling.style.display = 'flex';
+              "
+            />
+            <div class="photo-placeholder" style="display: none">
+              <span>YM</span>
+            </div>
+          </div>
+          <div class="available-tag">
+            <span class="pulse-dot"></span> Available for work ✦
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-bar reveal">
+        <div class="stat">
+          <span class="stat-number">01</span>
+          <span class="stat-label">Store Built &amp; Running</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">03</span>
+          <span class="stat-label">Core Technologies</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Commitment to Learn</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>HTML</span><span>✦</span><span>CSS</span><span>✦</span
+        ><span>JavaScript</span><span>✦</span><span>Responsive</span
+        ><span>✦</span><span>Git &amp; GitHub</span><span>✦</span
+        ><span>UI/UX</span><span>✦</span><span>HTML</span><span>✦</span
+        ><span>CSS</span><span>✦</span><span>JavaScript</span><span>✦</span
+        ><span>Responsive</span><span>✦</span><span>Git &amp; GitHub</span
+        ><span>✦</span><span>UI/UX</span><span>✦</span><span>HTML</span
+        ><span>✦</span><span>CSS</span><span>✦</span><span>JavaScript</span
+        ><span>✦</span><span>Responsive</span><span>✦</span
+        ><span>Git &amp; GitHub</span><span>✦</span><span>UI/UX</span
+        ><span>✦</span><span>HTML</span><span>✦</span><span>CSS</span
+        ><span>✦</span><span>JavaScript</span><span>✦</span
+        ><span>Responsive</span><span>✦</span><span>Git &amp; GitHub</span
+        ><span>✦</span><span>UI/UX</span><span>✦</span>
+      </div>
+    </div>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section id="projects" class="section">
+      <div class="section-header reveal">
+        <p class="label">Selected Work</p>
+        <h2 class="section-title">Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card featured reveal">
+          <span class="project-number">01</span>
+          <div class="project-icon">🏎️</div>
+          <h3 class="project-title">Apex Auto Motors</h3>
+          <p class="project-type">Premium Car Showroom</p>
+          <p class="project-desc" dir="rtl">
+            موقع معرض سيارات فاخر: عرض سيارات بمجسمات 3D، صفحة تفاصيل لكل
+            عربية، لوحة أدمن، ونسخة عربية.
+          </p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Three.js</span>
+          </div>
+          <a
+            class="project-link"
+            href="https://apex-auto-motors-wr1i.netlify.app"
+            target="_blank"
+            rel="noopener"
+            >View Live Site →</a
+          >
+        </article>
+
+        <article class="project-card reveal">
+          <span class="project-number">02</span>
+          <div class="project-icon">🛍️</div>
+          <h3 class="project-title">Saliner</h3>
+          <p class="project-type">Clothing Brand E-Store</p>
+          <p class="project-desc" dir="rtl">
+            متجر إلكتروني كامل لبراند هدوم: صفحة منتجات مع خصومات وترتيب، سلة
+            مشتريات، checkout، صفحة أدمن، ونسخة عربية — مبني من الصفر.
+          </p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <a
+            class="project-link"
+            href="https://saliner-store.netlify.app"
+            target="_blank"
+            rel="noopener"
+            >View Live Site →</a
+          >
+        </article>
+
+        <article class="project-card reveal">
+          <span class="project-number">03</span>
+          <div class="project-icon">✦</div>
+          <h3 class="project-title">This Portfolio</h3>
+          <p class="project-type">Personal Website</p>
+          <p class="project-desc" dir="rtl">
+            الموقع اللي انت فيه دلوقتي — تصميم داكن بلمسات ذهبية، مبني بإتقان من
+            غير مكتبات جاهزة.
+          </p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </article>
+
+        <article class="project-card coming-soon reveal">
+          <span class="project-number">04</span>
+          <div class="project-icon">◌</div>
+          <h3 class="project-title">Next Project</h3>
+          <p class="project-type">In Progress</p>
+          <p class="project-desc" dir="rtl">شغال على المشروع الجاي — قريب.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section id="skills" class="section">
+      <div class="skills-layout">
+        <div class="skills-intro reveal">
+          <p class="label">Expertise</p>
+          <h2 class="section-title">My<br />Skills.</h2>
+          <p class="skills-body" dir="rtl">
+            أدواتي اللي بشتغل بيها وبطوّرها كل يوم.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <span class="skill-icon">⬡</span
+            ><span class="skill-name">HTML5</span
+            ><span class="skill-level">Comfortable</span>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-icon">✦</span><span class="skill-name">CSS3</span
+            ><span class="skill-level">Comfortable</span>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-icon">◈</span
+            ><span class="skill-name">JavaScript</span
+            ><span class="skill-level">Learning</span>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-icon">⊞</span
+            ><span class="skill-name">Responsive Design</span
+            ><span class="skill-level">Comfortable</span>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-icon">⌥</span
+            ><span class="skill-name">Git &amp; GitHub</span
+            ><span class="skill-level">Learning</span>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-icon">◐</span
+            ><span class="skill-name">UI/UX Fundamentals</span
+            ><span class="skill-level">Learning</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="section contact">
+      <div class="contact-inner reveal">
+        <p class="label">Get In Touch</p>
+        <h2 class="contact-title">Let's Build<br />Something<br />Great.</h2>
+        <p class="contact-body" dir="rtl">
+          مهتم تشتغل معايا؟ بعتلي وهرد في أقرب وقت.
+        </p>
+
+        <div class="contact-cards">
+          <a class="contact-card" href="mailto:yuoseefmostafa33@gmail.com">
+            <span class="contact-icon">✉</span>
+            <span class="contact-info"
+              ><span class="contact-label">Email</span
+              ><span class="contact-value"
+                >yuoseefmostafa33@gmail.com</span
+              ></span
+            >
+            <span class="contact-arrow">→</span>
+          </a>
+          <a
+            class="contact-card"
+            href="https://github.com/yuoseefmostafa33-ctrl"
+            target="_blank"
+            rel="noopener"
+          >
+            <span class="contact-icon">◈</span>
+            <span class="contact-info"
+              ><span class="contact-label">GitHub</span
+              ><span class="contact-value"
+                >github.com/yuoseefmostafa33-ctrl</span
+              ></span
+            >
+            <span class="contact-arrow">→</span>
+          </a>
+          <a
+            class="contact-card"
+            href="https://www.linkedin.com/in/yuoseef-mostafa-3b46a2352/"
+            target="_blank"
+            rel="noopener"
+          >
+            <span class="contact-icon">⊞</span>
+            <span class="contact-info"
+              ><span class="contact-label">LinkedIn</span
+              ><span class="contact-value"
+                >linkedin.com/in/yuoseef-mostafa</span
+              ></span
+            >
+            <span class="contact-arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+      <span>© 2026 Youseef Mustafa</span>
+      <span>Designed &amp; Built with ✦</span>
+    </footer>
+
+    <div class="progress"></div>
+    <div class="spot"></div>
+    <script src="main.js"></script>
+    <script src="option.js"></script>
+  </body>
+</html>
